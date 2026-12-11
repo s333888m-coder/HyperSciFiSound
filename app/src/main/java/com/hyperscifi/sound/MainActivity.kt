@@ -274,8 +274,7 @@ class MainActivity : AppCompatActivity() {
         logView.text = if (logs.isEmpty()) {
             "अभी कोई इवेंट रिकॉर्ड नहीं हुआ है।"
         } else {
-            logs.reversed().joinToString("
-")
+            logs.reversed().joinToString("\n")
         }
     }
 
